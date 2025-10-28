@@ -1,0 +1,72 @@
+/* General Page Styling */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+.section {
+  margin: 40px auto;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.section-title {
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.sub-title {
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.text {
+  font-size: 18px;
+  text-align: center;
+  line-height: 1.7;
+  color: #444;
+}
+
+.highlight {
+  color: #d63384;
+}
+
+/* Video styling */
+iframe {
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  width: 560px;
+  height: 315px;
+}
+
+/* Color Themes */
+.blue-bg { color: #0078D7; background-color: #EAF5FF; }
+.green-bg { color: #2E8B57; background-color: #E9F7EF; }
+.purple-bg { color: #9C27B0; background-color: #F3E5F5; }
+.pink-bg { color: #C2185B; background-color: #FCE4EC; }
+.red-bg { color: #e74c3c; background-color: #fdecea; }
+.teal-bg { color: #0E6251; background-color: #E8F6F3; }
+.orange-bg { color: #CA6F1E; background-color: #FEF5E7; }
+.yellow-bg { color: #AF601A; background-color: #FBEED7; }
+.violet-bg { color: #76448A; background-color: #F5EEF8; }
+.indigo-bg { color: #283593; background-color: #E8EAF6; }
+.blue-bg-light { color: #1A5276; background-color: #EAF2F8; }
+.green-bg-light { color: #229954; background-color: #E9F7EF; }
+.purple-bg-light { color: #884EA0; background-color: #F5EEF8; }
+.red-bg-light { color: #B03A2E; background-color: #FDEDEC; }
+
+/* Additional Text Colors */
+.purple-text { color: #6A1B9A; }
+.dark-text { color: #2c3e50; }
+.dark-green { color: #145A32; }
